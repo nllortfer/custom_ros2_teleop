@@ -5,7 +5,7 @@ This node includes aditional features, as continuous movement, discrete movement
 ## Requirements
 
 *   ROS 2 (Humble)
-*   Paquetes de Python: `rclpy`, `geometry_msgs`
+*   Packages: `rclpy`, `geometry_msgs`
 
 ## Execution
 To run the node, make sure the package is compiled. Then open the terminal and run:
